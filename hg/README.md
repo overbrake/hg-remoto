@@ -26,7 +26,7 @@ Icones de Android (`hg/branding/android`) e macOS (`hg/branding/icon.icns`) fica
 
 Pelo GitHub Actions: aba Actions -> "HG Remoto - Windows x64" -> Run workflow (ramo `hg-remoto`), com:
 
-- `rendezvous_server`: host do hbbs (padrao `2.24.192.117`);
+- `rendezvous_server`: host do hbbs (padrao `remoto.hgvision.com.br`);
 - `rs_pub_key`: conteudo de `id_ed25519.pub` do hbbs.
 
 Ou via CLI: `gh workflow run hg-windows.yml --ref hg-remoto -f rendezvous_server=HOST -f rs_pub_key=CHAVE`.

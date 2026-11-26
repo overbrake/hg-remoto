@@ -9,7 +9,7 @@ on:
       rendezvous_server:
         description: "Servidor de rendezvous (hbbs) embutido no cliente"
         required: true
-        default: "2.24.192.117"
+        default: "remoto.hgvision.com.br"
         type: string
       rs_pub_key:
         description: "Chave PUBLICA do hbbs (id_ed25519.pub)"

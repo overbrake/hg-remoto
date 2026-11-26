@@ -5,7 +5,7 @@
 # nao for encontrado (nada de substituicao silenciosa que nao casou).
 #
 # Variaveis de ambiente (todas com padrao):
-#   HG_RENDEZVOUS_SERVER  host do hbbs (padrao 2.24.192.117)
+#   HG_RENDEZVOUS_SERVER  host do hbbs (padrao remoto.hgvision.com.br)
 #   HG_RS_PUB_KEY         chave PUBLICA do hbbs (id_ed25519.pub)
 #   HG_APP_NAME           nome tecnico, so [A-Za-z0-9_-] (padrao HGRemoto)
 set -euo pipefail
@@ -14,7 +14,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
 HG_APP_NAME="${HG_APP_NAME:-HGRemoto}"
-HG_RENDEZVOUS_SERVER="${HG_RENDEZVOUS_SERVER:-2.24.192.117}"
+HG_RENDEZVOUS_SERVER="${HG_RENDEZVOUS_SERVER:-remoto.hgvision.com.br}"
 HG_RS_PUB_KEY="${HG_RS_PUB_KEY:-xaP6i48XQheQ43e2AR1EO2dUoHx4Un3uNh+0cMk6yMg=}"
 
 # Validacao das entradas (evita injecao em Rust/shell).
